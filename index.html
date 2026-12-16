@@ -11,6 +11,12 @@
          font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif }
   h1 { font-size:30px; font-weight:700; margin:0 0 4px }
   h1 .dash { color:#2e7bb8; font-weight:600 }
+  /* 16 Dec 2026: key to the hiTech007 home page, like the other sites' header keys */
+  .top { display:flex; align-items:center; gap:14px; flex-wrap:wrap }
+  .top h1 { margin-right:auto }
+  a.sk-home { font-weight:800; font-size:13px; color:#0d1117; text-decoration:none; border-radius:999px; padding:4px 13px;
+              background:linear-gradient(90deg,#d0d7de,#ffffff); border:1px solid #b6c0ca; white-space:nowrap }
+  a.sk-home:hover { text-decoration:none; filter:brightness(1.05); transform:translateY(-1px) }
   /* the company name, the same on every hiTech007 site: hi #0969da · Tech #1a7f37 · 007 #cf222e, Poppins 700 */
   a.hx-logo { font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif; font-weight:700; letter-spacing:-.01em;
               text-decoration:none; white-space:nowrap }
@@ -48,7 +54,8 @@
   a.first { outline:2px solid var(--link); outline-offset:2px; border-radius:2px }
 </style>
 
-<h1>CCIE Automation Documentation <span class="dash">&mdash;</span> <a class="hx-logo" href="https://hitech007.ai/" target="_blank" rel="noopener" title="hiTech007" aria-label="hiTech007"><span class="hb">hi</span><span class="hg">Tech</span><span class="hr">007</span></a></h1>
+<div class="top"><h1>CCIE Automation Documentation <span class="dash">&mdash;</span> <a class="hx-logo" href="https://hitech007.ai/" target="_blank" rel="noopener" title="hiTech007" aria-label="hiTech007"><span class="hb">hi</span><span class="hg">Tech</span><span class="hr">007</span></a></h1>
+  <a class="sk-home" href="https://hitech007.ai/" target="_blank" rel="noopener">hiTech007-Home</a></div>
 <p class="sub">Reference for the CCIE Automation lab exam. Software as installed on the
    hiTech007 lab workstation, with links to the current documentation for each.</p>
 
